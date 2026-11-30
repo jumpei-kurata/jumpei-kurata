@@ -46,7 +46,7 @@
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#518 パスワード機能を実装するならこれやるな！ユーザーによる脆弱なパスワードを誘発してしまうアンチパターンN選](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#519 バックエンドエンジニアがスマホアプリ作ってハマったこと](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
