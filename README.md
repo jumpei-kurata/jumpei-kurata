@@ -46,7 +46,7 @@
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#519 バックエンドエンジニアがスマホアプリ作ってハマったこと](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#520 Sakana AIって何してる会社？日本からフロンティアAIを](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
