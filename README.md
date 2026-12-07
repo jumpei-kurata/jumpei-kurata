@@ -46,7 +46,7 @@
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#520 Sakana AIって何してる会社？日本からフロンティアAIを](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#521 技術勉強会ってもうやらないべき？](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
