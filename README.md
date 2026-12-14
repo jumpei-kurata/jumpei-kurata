@@ -46,7 +46,7 @@
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#522 CodeSummitのテーマにあった「ソフトウェアファクトリー」を知らないと恥ずかしい](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#523 できるだけぴったりの追加購入で送料を無料にするためのアルゴリズム！](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
