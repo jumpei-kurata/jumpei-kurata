@@ -5,29 +5,29 @@
 <text x="25" y="35" class="t">Most Used Languages</text>
 <clipPath id="bar"><rect x="25" y="55" width="300" height="8" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="55" width="82.99" height="8" fill="#00B4AB"/>
-<rect x="107.49" y="55" width="77.85" height="8" fill="#f1e05a"/>
-<rect x="184.84" y="55" width="53.18" height="8" fill="#3572A5"/>
-<rect x="237.52" y="55" width="43.85" height="8" fill="#3178c6"/>
-<rect x="280.86" y="55" width="23.92" height="8" fill="#F05138"/>
-<rect x="304.28" y="55" width="10.70" height="8" fill="#89e051"/>
-<rect x="314.48" y="55" width="7.14" height="8" fill="#336790"/>
-<rect x="321.12" y="55" width="4.38" height="8" fill="#b07219"/>
+<rect x="25.00" y="55" width="82.54" height="8" fill="#00B4AB"/>
+<rect x="107.04" y="55" width="77.96" height="8" fill="#f1e05a"/>
+<rect x="184.51" y="55" width="53.98" height="8" fill="#3572A5"/>
+<rect x="237.99" y="55" width="43.61" height="8" fill="#3178c6"/>
+<rect x="281.10" y="55" width="23.79" height="8" fill="#F05138"/>
+<rect x="304.40" y="55" width="10.64" height="8" fill="#89e051"/>
+<rect x="314.54" y="55" width="7.11" height="8" fill="#336790"/>
+<rect x="321.14" y="55" width="4.36" height="8" fill="#b07219"/>
 </g>
 <circle cx="30" cy="81" r="5" fill="#00B4AB"/>
-<text x="40" y="85" class="l">Dart 27.50%</text>
+<text x="40" y="85" class="l">Dart 27.35%</text>
 <circle cx="180" cy="81" r="5" fill="#f1e05a"/>
-<text x="190" y="85" class="l">JavaScript 25.78%</text>
+<text x="190" y="85" class="l">JavaScript 25.82%</text>
 <circle cx="30" cy="106" r="5" fill="#3572A5"/>
-<text x="40" y="110" class="l">Python 17.56%</text>
+<text x="40" y="110" class="l">Python 17.83%</text>
 <circle cx="180" cy="106" r="5" fill="#3178c6"/>
-<text x="190" y="110" class="l">TypeScript 14.45%</text>
+<text x="190" y="110" class="l">TypeScript 14.37%</text>
 <circle cx="30" cy="131" r="5" fill="#F05138"/>
-<text x="40" y="135" class="l">Swift 7.81%</text>
+<text x="40" y="135" class="l">Swift 7.76%</text>
 <circle cx="180" cy="131" r="5" fill="#89e051"/>
-<text x="190" y="135" class="l">Shell 3.40%</text>
+<text x="190" y="135" class="l">Shell 3.38%</text>
 <circle cx="30" cy="156" r="5" fill="#336790"/>
-<text x="40" y="160" class="l">PLpgSQL 2.21%</text>
+<text x="40" y="160" class="l">PLpgSQL 2.20%</text>
 <circle cx="180" cy="156" r="5" fill="#b07219"/>
 <text x="190" y="160" class="l">Java 1.29%</text>
 </svg>
