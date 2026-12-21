@@ -46,7 +46,7 @@
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#524 ソートアルゴリズムを駆使して背の順で並べましょ！](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#525 AI時代にライバルに差をつけるには・・・・薄い知識だ！！！(？)](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
