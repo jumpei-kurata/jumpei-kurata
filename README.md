@@ -46,7 +46,7 @@
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#525 AI時代にライバルに差をつけるには・・・・薄い知識だ！！！(？)](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#526 電卓の次は遅延カメラ！月1アプリリリース企画のリアルな収支とTips](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
