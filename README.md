@@ -20,7 +20,7 @@
 | 📍 | Based in **Vancouver, Canada** 🍁 (Open Work Permit (IEC), no sponsorship required) |
 | 💡 | **4+ years** as a software engineer, including **2 years on SoftBank's enterprise LLM platform** (Azure OpenAI · RAG · Full-Stack) |
 | 🔧 | **Python** · **TypeScript** · **Azure OpenAI** · RAG · Terraform · Docker |
-| 📱 | **7 iOS apps** on the [App Store](https://apps.apple.com/ca/developer/jumpei-kurata/id6818703251), built solo in 2026 |
+| 📱 | **[7 iOS apps](#-featured-projects)** on the App Store, built solo in 2026 |
 | 🎙️ | Podcast host — [ひまじんプログラマー](https://podcasts.apple.com/us/podcast/id1601084785) *(Top 10 in Japan, Peak #7)* |
 | 👥 | Runs **[ひまプロ談話室](https://docs.google.com/forms/d/1qkJjqsy0UA9FPLuAuGTcq7aV2DREP1CWj90gmloqjks/viewform)** — Slack community of **350+ engineers** |
 | 💼 | **Open to work** — software developer roles in Canada |
