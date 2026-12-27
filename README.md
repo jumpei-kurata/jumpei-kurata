@@ -4,10 +4,10 @@
 
 ✨ [![GitHub Profile Views](https://komarev.com/ghpvc/?username=jumpei-kurata&style=for-the-badge&color=ec4899&label=GitHub+Profile+Views)](https://github.com/jumpei-kurata) ✨
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+)](https://www.linkedin.com/in/jumpei-kurata/)
-[![X](https://img.shields.io/badge/PROFILE-1D9BF0?style=for-the-badge&logo=x&logoColor=white)](https://x.com/panpaaaaash)
-[![NeetCode](https://img.shields.io/badge/NeetCode-00BF63?style=for-the-badge&logo=leetcode&logoColor=white)](https://neetcode.io/profile/jumpei-kurata)
-[![Apple Podcasts](https://img.shields.io/badge/Apple_Podcasts-9933CC?style=for-the-badge&logo=Apple%20Podcasts&logoColor=white)](https://podcasts.apple.com/us/podcast/id1601084785)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/jumpei-kurata/)
+[![X](./assets/badges/x.svg)](https://x.com/panpaaaaash)
+[![NeetCode](./assets/badges/neetcode.svg)](https://neetcode.io/profile/jumpei-kurata)
+[![Apple Podcasts](./assets/badges/apple-podcasts.svg)](https://podcasts.apple.com/us/podcast/id1601084785)
 
 </div>
 
@@ -20,10 +20,33 @@
 | 📍 | Based in **Vancouver, Canada** 🍁 (Open Work Permit (IEC), no sponsorship required) |
 | 💡 | **4+ years** as a software engineer, including **2 years on SoftBank's enterprise LLM platform** (Azure OpenAI · RAG · Full-Stack) |
 | 🔧 | **Python** · **TypeScript** · **Azure OpenAI** · RAG · Terraform · Docker |
+| 📱 | **7 iOS apps** on the [App Store](https://apps.apple.com/ca/developer/jumpei-kurata/id6818703251), built solo in 2026 |
 | 🎙️ | Podcast host — [ひまじんプログラマー](https://podcasts.apple.com/us/podcast/id1601084785) *(Top 10 in Japan, Peak #7)* |
 | 👥 | Runs **[ひまプロ談話室](https://docs.google.com/forms/d/1qkJjqsy0UA9FPLuAuGTcq7aV2DREP1CWj90gmloqjks/viewform)** — Slack community of **350+ engineers** |
 | 💼 | **Open to work** — software developer roles in Canada |
 | 📫 | se.jumpei114kurata@gmail.com |
+
+---
+
+## 🚀 Featured Projects
+
+**iOS apps** (designed, built and released solo)
+
+| | App | What it does | Tech |
+|:---:|---------|-------------|------|
+| <img src="./assets/apps/shadowmate.jpg" width="48" alt="ShadowMate icon" /> | [**ShadowMate**](https://apps.apple.com/ca/app/shadowmate-shadowing-player/id6838230198) | Language shadowing practice with your own audio. Tap a sentence to loop it, record yourself, and compare. Speech-to-text runs on the device | Flutter · Dart · Swift |
+| <img src="./assets/apps/replayclip.jpg" width="48" alt="ReplayClip icon" /> | [**ReplayClip**](https://apps.apple.com/ca/app/replayclip-video-delay-camera/id6819879439) | Video delay camera for sports and movement practice. Do a rep, turn around, and watch it. Includes frame stepping, slow motion and drawing on paused frames | SwiftUI |
+| <img src="./assets/apps/overnights.jpg" width="48" alt="Overnights icon" /> | [**Overnights**](https://apps.apple.com/ca/app/overnights-custody-tracker/id6845620733) | Private log for separated parents. One tap each evening gives you a count of nights, a calendar and a report to share | SwiftUI |
+
+Also on the App Store: [Choredown](https://apps.apple.com/ca/app/choredown-family-chore-game/id6846169374) (family chore game) · [Rowstep](https://apps.apple.com/ca/app/rowstep-crochet-row-counter/id6851078326) (crochet row counter) · [Waverow](https://apps.apple.com/ca/app/waverow-slow-down-loop/id6844845463) (slow down and loop audio) · [NoEquals](https://apps.apple.com/ca/app/noequals-voice-calculator/id6818703251) (voice calculator)
+
+**Open source and web**
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [Himadan Archive](https://github.com/himapro-community/himadan-archive) | Web app that archives and browses the Slack history of a 350+ member developer community, with a daily crawler on GitHub Actions | React · Fastify · Prisma · TypeScript |
+| [private-stats-cards](https://github.com/jumpei-kurata/private-stats-cards) | GitHub Action that builds profile stats and top-languages cards including private repos, using a read-only fine-grained token (on the GitHub Marketplace) | Python · GitHub Actions · GraphQL |
+| [usage-band](https://github.com/jumpei-kurata/claude-mods) | Claude Code mod that shows your 5-hour and weekly usage next to the prompt | TypeScript |
 
 ---
 
@@ -59,37 +82,40 @@
 
 **AI & LLMs**
 
-![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6366F1?style=for-the-badge&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Azure OpenAI](./assets/badges/azure-openai.svg)
+![RAG](./assets/badges/rag.svg)
+![GitHub Copilot](./assets/badges/github-copilot.svg)
+![Claude Code](./assets/badges/claude-code.svg)
+![MCP](./assets/badges/mcp.svg)
+![Gemini](./assets/badges/gemini.svg)
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+![Python](./assets/badges/python.svg)
+![TypeScript](./assets/badges/typescript.svg)
+![JavaScript](./assets/badges/javascript.svg)
+![Swift](./assets/badges/swift.svg)
+![Dart](./assets/badges/dart.svg)
+![Java](./assets/badges/java.svg)
+![SQL](./assets/badges/sql.svg)
 
 **Cloud & Infrastructure**
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Azure](./assets/badges/azure.svg)
+![AWS](./assets/badges/aws.svg)
+![Google Cloud](./assets/badges/google-cloud.svg)
+![Terraform](./assets/badges/terraform.svg)
+![Docker](./assets/badges/docker.svg)
+![GitHub Actions](./assets/badges/github-actions.svg)
 
 **Frameworks & Tools**
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SwiftUI](./assets/badges/swiftui.svg)
+![Flutter](./assets/badges/flutter.svg)
+![Vue.js](./assets/badges/vue.svg)
+![Elasticsearch](./assets/badges/elasticsearch.svg)
+![Playwright](./assets/badges/playwright.svg)
+![Git](./assets/badges/git.svg)
 
 ---
 
@@ -110,27 +136,15 @@
 
 ## 🏅 Certifications
 
-![AZ-104](https://img.shields.io/badge/AZ--104_Azure_Administrator-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Oracle Java](https://img.shields.io/badge/Oracle_Java_SE_11_Silver-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [ReplayClip](https://apps.apple.com/ca/app/replayclip-video-delay-camera/id6819879439) | iOS video delay camera for dance and sports practice, built solo (App Store, 2026) | SwiftUI |
-| [NoEquals](https://apps.apple.com/ca/app/noequals-voice-calculator/id6818703251) | iOS calculator that shows the result as you type, built solo (App Store, 2026) | SwiftUI |
-| [Himadan Archive](https://github.com/himapro-community/himadan-archive) | Web app that archives and browses the Slack history of a 350+ member developer community, with a daily crawler on GitHub Actions | React · Fastify · Prisma · TypeScript |
-| [private-stats-cards](https://github.com/jumpei-kurata/private-stats-cards) | GitHub Action that builds profile stats and top-languages cards including private repos, using a read-only fine-grained token (on the GitHub Marketplace) | Python · GitHub Actions · GraphQL |
-| [usage-band](https://github.com/jumpei-kurata/claude-mods) | Claude Code mod that shows your 5-hour and weekly usage next to the prompt | TypeScript |
+![AZ-104](./assets/badges/az-104.svg)
+![Oracle Java](./assets/badges/oracle-java.svg)
 
 ---
 
 ## 📬 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+)](https://www.linkedin.com/in/jumpei-kurata/)
-[![X](https://img.shields.io/badge/FOLLOW-1D9BF0?style=for-the-badge&logo=x&logoColor=white)](https://x.com/panpaaaaash)
-[![Apple Podcasts](https://img.shields.io/badge/Apple_Podcasts-9933CC?style=for-the-badge&logo=Apple%20Podcasts&logoColor=white)](https://podcasts.apple.com/us/podcast/id1601084785)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:se.jumpei114kurata@gmail.com)
-[![Join Community](https://img.shields.io/badge/Join_Community-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://docs.google.com/forms/d/1qkJjqsy0UA9FPLuAuGTcq7aV2DREP1CWj90gmloqjks/viewform)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/jumpei-kurata/)
+[![X](./assets/badges/x-follow.svg)](https://x.com/panpaaaaash)
+[![Apple Podcasts](./assets/badges/apple-podcasts.svg)](https://podcasts.apple.com/us/podcast/id1601084785)
+[![Email](./assets/badges/gmail.svg)](mailto:se.jumpei114kurata@gmail.com)
+[![Join Community](./assets/badges/slack.svg)](https://docs.google.com/forms/d/1qkJjqsy0UA9FPLuAuGTcq7aV2DREP1CWj90gmloqjks/viewform)
