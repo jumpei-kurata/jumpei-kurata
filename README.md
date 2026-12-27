@@ -56,9 +56,7 @@ Also on the App Store: [Choredown](https://apps.apple.com/ca/app/choredown-famil
 <tr>
 <td width="130" valign="middle">
 
-<!-- PODCAST_IMAGE_START -->
-<a href="https://podcasts.apple.com/us/podcast/id1601084785"><img src="https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/ad/8e/fd/ad8efde9-ff28-54d8-e19c-5d59e7c9291a/mza_4474957022231398879.jpeg/600x600bb.jpg" width="120" alt="ひまじんプログラマー" /></a>
-<!-- PODCAST_IMAGE_END -->
+<a href="https://podcasts.apple.com/us/podcast/id1601084785"><img src="./assets/podcast.jpg" width="120" alt="ひまじんプログラマー" /></a>
 
 </td>
 <td valign="top">
@@ -129,7 +127,7 @@ Also on the App Store: [Choredown](https://apps.apple.com/ca/app/choredown-famil
 <div align="center"><sub>Cards built with <a href="https://github.com/jumpei-kurata/private-stats-cards">private-stats-cards</a></sub></div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=jumpei-kurata&theme=tokyonight&hide_border=true" />
+  <img src="./assets/streak.svg" alt="GitHub contribution streak" />
 </div>
 
 ---
