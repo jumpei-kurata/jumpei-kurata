@@ -67,7 +67,7 @@ Also on the App Store: [Choredown](https://apps.apple.com/ca/app/choredown-famil
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#526 電卓の次は遅延カメラ！月1アプリリリース企画のリアルな収支とTips](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#527 12ヶ月連続アプリリリースじゅんぺーによる渾身の3作目は語学学習アプリ！効果のあるメトリクスの取り方とは！？](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
