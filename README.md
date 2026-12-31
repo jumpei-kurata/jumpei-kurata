@@ -67,7 +67,7 @@ Also on the App Store: [Choredown](https://apps.apple.com/ca/app/choredown-famil
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#527 12ヶ月連続アプリリリースじゅんぺーによる渾身の3作目は語学学習アプリ！効果のあるメトリクスの取り方とは！？](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#523 良いお年を！！！　2027年の目標設定〜ひまプロ編〜](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
