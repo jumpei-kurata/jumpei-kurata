@@ -20,7 +20,7 @@
 | 📍 | Based in **Vancouver, Canada** 🍁 (Open Work Permit (IEC), no sponsorship required) |
 | 💡 | **4+ years** as a software engineer, including **2 years on SoftBank's enterprise LLM platform** (Azure OpenAI · RAG · Full-Stack) |
 | 🔧 | **Python** · **TypeScript** · **Azure OpenAI** · RAG · Terraform · Docker |
-| 📱 | **[7 iOS apps](#-featured-projects)** on the App Store, built solo in 2026 |
+| 📱 | **[8 iOS apps](#-featured-projects)** on the App Store, built solo in 2026 |
 | 🎙️ | Podcast host — [ひまじんプログラマー](https://podcasts.apple.com/us/podcast/id1601084785) *(Top 10 in Japan, Peak #7)* |
 | 👥 | Runs **[ひまプロ談話室](https://docs.google.com/forms/d/1qkJjqsy0UA9FPLuAuGTcq7aV2DREP1CWj90gmloqjks/viewform)** — Slack community of **350+ engineers** |
 | 💼 | **Open to work** — software developer roles in Canada |
@@ -38,7 +38,7 @@
 | <img src="./assets/apps/replayclip.jpg" width="48" alt="ReplayClip icon" /> | [**ReplayClip**](https://apps.apple.com/ca/app/replayclip-video-delay-camera/id6819879439) | Video delay camera for sports and movement practice. Do a rep, turn around, and watch it. Includes frame stepping, slow motion and drawing on paused frames | SwiftUI |
 | <img src="./assets/apps/overnights.jpg" width="48" alt="Overnights icon" /> | [**Overnights**](https://apps.apple.com/ca/app/overnights-custody-tracker/id6845620733) | Private log for separated parents. One tap each evening gives you a count of nights, a calendar and a report to share | SwiftUI |
 
-Also on the App Store: [Choredown](https://apps.apple.com/ca/app/choredown-family-chore-game/id6846169374) (family chore game) · [Rowstep](https://apps.apple.com/ca/app/rowstep-crochet-row-counter/id6851078326) (crochet row counter) · [Waverow](https://apps.apple.com/ca/app/waverow-slow-down-loop/id6844845463) (slow down and loop audio) · [NoEquals](https://apps.apple.com/ca/app/noequals-voice-calculator/id6818703251) (voice calculator)
+Also on the App Store: [Secondlingual](https://apps.apple.com/ca/app/secondlingual-chat-translator/id6851053227) (AI keyboard that turns your language into natural English) · [Choredown](https://apps.apple.com/ca/app/choredown-family-chore-game/id6846169374) (family chore game) · [Rowstep](https://apps.apple.com/ca/app/rowstep-crochet-row-counter/id6851078326) (crochet row counter) · [Waverow](https://apps.apple.com/ca/app/waverow-slow-down-loop/id6844845463) (slow down and loop audio) · [NoEquals](https://apps.apple.com/ca/app/noequals-voice-calculator/id6818703251) (voice calculator)
 
 **Open source and web**
 
