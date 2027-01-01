@@ -67,7 +67,7 @@ Also on the App Store: [Choredown](https://apps.apple.com/ca/app/choredown-famil
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#523 良いお年を！！！　2027年の目標設定〜ひまプロ編〜](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#524 明けましておめでとうございます！　2027年目標設定〜のり編〜](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
