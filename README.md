@@ -67,7 +67,7 @@ Also on the App Store: [Secondlingual](https://apps.apple.com/ca/app/secondlingu
 > ⚠️ *Japanese only — sorry about that!*
 
 <!-- PODCAST_EPISODE_START -->
-🎧 **[#524 明けましておめでとうございます！　2027年目標設定〜のり編〜](https://podcasts.apple.com/us/podcast/id1601084785)**
+🎧 **[#525 明けましておめでとうございます！　2027年目標設定〜かいち編〜](https://podcasts.apple.com/us/podcast/id1601084785)**
 <!-- PODCAST_EPISODE_END -->
 
 </td>
