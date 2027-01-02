@@ -5,21 +5,21 @@
 <text x="25" y="35" class="t">Most Used Languages</text>
 <clipPath id="bar"><rect x="25" y="55" width="300" height="8" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="25.00" y="55" width="93.72" height="8" fill="#F05138"/>
-<rect x="118.22" y="55" width="60.83" height="8" fill="#f1e05a"/>
-<rect x="178.55" y="55" width="49.58" height="8" fill="#00B4AB"/>
-<rect x="227.63" y="55" width="46.37" height="8" fill="#3572A5"/>
-<rect x="273.49" y="55" width="35.64" height="8" fill="#3178c6"/>
-<rect x="308.63" y="55" width="9.76" height="8" fill="#89e051"/>
-<rect x="317.89" y="55" width="5.33" height="8" fill="#336790"/>
+<rect x="25.00" y="55" width="93.82" height="8" fill="#F05138"/>
+<rect x="118.32" y="55" width="60.80" height="8" fill="#f1e05a"/>
+<rect x="178.62" y="55" width="49.55" height="8" fill="#00B4AB"/>
+<rect x="227.66" y="55" width="46.36" height="8" fill="#3572A5"/>
+<rect x="273.53" y="55" width="35.62" height="8" fill="#3178c6"/>
+<rect x="308.64" y="55" width="9.76" height="8" fill="#89e051"/>
+<rect x="317.90" y="55" width="5.33" height="8" fill="#336790"/>
 <rect x="322.73" y="55" width="2.77" height="8" fill="#b07219"/>
 </g>
 <circle cx="30" cy="81" r="5" fill="#F05138"/>
-<text x="40" y="85" class="l">Swift 31.07%</text>
+<text x="40" y="85" class="l">Swift 31.11%</text>
 <circle cx="180" cy="81" r="5" fill="#f1e05a"/>
-<text x="190" y="85" class="l">JavaScript 20.11%</text>
+<text x="190" y="85" class="l">JavaScript 20.10%</text>
 <circle cx="30" cy="106" r="5" fill="#00B4AB"/>
-<text x="40" y="110" class="l">Dart 16.36%</text>
+<text x="40" y="110" class="l">Dart 16.35%</text>
 <circle cx="180" cy="106" r="5" fill="#3572A5"/>
 <text x="190" y="110" class="l">Python 15.29%</text>
 <circle cx="30" cy="131" r="5" fill="#3178c6"/>
